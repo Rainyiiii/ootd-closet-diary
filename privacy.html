@@ -1,31 +1,69 @@
 <!doctype html>
 <html lang="zh-Hans">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>衣橱日记 · 隐私政策</title><link rel="stylesheet" href="styles.css"></head>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>衣橱日记 · 隐私政策</title>
+<link rel="stylesheet" href="styles.css">
+</head>
 <body><main>
-<span class="tag">隐私政策</span><h1>衣橱日记隐私政策</h1>
-<p>生效日期：2026-11-10 · 适用版本：1.0.0 及之后</p>
-<div class="card"><h2>1. 我们保存什么</h2>
-<p>衣物照片、衣物信息、搭配、日历记录、分类和偏好保存在你的设备本机。App 没有账号系统，不会把这些内容上传到开发者服务器。</p></div>
-<div class="card"><h2>2. 权限</h2>
+<span class="tag">隐私政策</span>
+<h1>衣橱日记隐私政策</h1>
+<p>2026 年 12 月 28 日更新并生效。适用于衣橱日记，包括 4.0 版本。部分功能仅在支持的版本和设备上提供。</p>
+<p>衣橱日记无需注册账号。你的衣橱默认保存在本机。我们不会把衣橱内容上传到开发者服务器，也不会出售这些内容、投放广告或跨 App 跟踪你。</p>
+
+<section class="card">
+<h2>1. 你在设备上保存的数据</h2>
+<p>为了整理衣物、制作搭配和回顾穿着情况，App 会保存你添加的衣物信息、图片、搭配、分类、穿着记录、穿搭计划、日记、评分、旅行清单和偏好设置。你可以随时查看、修改、导出或删除这些内容。</p>
+<p>添加衣物、人物或日记照片时，可以使用相机或从相册选择图片。衣物抠图在设备上处理。小组件通过本机共享空间读取展示所需的快照，不展示受分类锁保护的衣物或搭配。</p>
+</section>
+
+<section class="card">
+<h2>2. 你可以选择的权限</h2>
 <ul>
-<li><strong>照片/相机</strong>：你主动添加衣物或人物照片时使用；照片仅保存在本机。</li>
-<li><strong>定位</strong>：只有你允许并开启自动天气时使用，用于获取当地天气。</li>
-<li><strong>本地网络</strong>：仅用于发现附近设备并传输衣橱数据。</li>
-<li><strong>面容 ID / 触控 ID</strong>：由 iOS LocalAuthentication 在本机验证，用于解锁分类锁。</li>
-</ul></div>
-<div class="card"><h2>3. 天气与第三方</h2>
-<p>App Store 版本使用 Apple WeatherKit。查询天气时，城市或当前位置坐标会发送给 Apple Weather，用于返回当地天气；App 内会显示 Apple Weather 归属标识和条款链接。位置不会用于广告或跨 App 跟踪。</p>
-<p>个人自签版本使用和风天气（QWeather）及其代理；App Store 版本不包含和风天气私钥。</p></div>
-<div class="card"><h2>4. 分类锁</h2>
-<p>密码优先保存为 Keychain 加盐哈希；签名环境不支持 Keychain 时回退到 App 沙盒受保护文件。锁住分类的内容会从衣橱、搭配、统计、备份、附近传输和小组件中排除；完成验证后才可查看或导出。</p></div>
-<div class="card"><h2>5. 附近传输与备份</h2>
-<p>附近传输只在用户主动配对的两台设备之间进行，使用临时密钥和 ChaChaPoly 加密，不经过开发者服务器。备份文件由你主动导出；可选择是否包含上锁内容，包含前需要设备验证。</p></div>
-<div class="card"><h2>6. 数据删除</h2>
-<p>你可以在 App 内清除全部数据，或删除 App 删除本机数据。分类锁记录、Keychain 项和 App Group 小组件快照会随 App 删除而清理。</p></div>
-<div class="card"><h2>7. 儿童与变更</h2>
-<p>App 不面向儿童收集个人信息。隐私政策如有变更，会更新本页日期和版本说明。</p></div>
-<div class="card"><h2>8. 联系</h2><p>邮箱：<a href="mailto:ushio0314@163.com">ushio0314@163.com</a></p></div>
+<li><strong>相机和照片</strong>用于拍摄或导入你选择的图片。拒绝相机权限不影响从相册选图。</li>
+<li><strong>定位</strong>用于获取当地天气。只有在你允许定位并使用自动定位功能时，App 才会读取当前位置。你也可以手动选择城市。</li>
+<li><strong>通知</strong>用于你主动开启的每日提醒。提醒由本机发送，不展示衣物或照片。</li>
+<li><strong>本地网络</strong>用于发现附近设备、配对传输和局域网同步。</li>
+<li><strong>面容 ID 或触控 ID</strong>用于解锁受保护的分类。iOS 在设备上验证身份，App 不读取你的面部或指纹数据。</li>
+</ul>
+<p>你可以随时在系统“设置”中更改权限。关闭某项权限会影响相应功能，不会删除已经保存的内容。</p>
+</section>
+
+<section class="card">
+<h2>3. 备份、传输和同步</h2>
+<p>备份和同步的内容可能包括衣物、搭配、穿搭计划、穿着记录、日记及照片、旅行清单、分类和偏好设置。偏好设置中可能包含城市名称和天气信息。为识别设备、合并更改和处理冲突，App 还会使用设备标识、修改记录与同步状态。</p>
+<ul>
+<li><strong>本地备份与分享。</strong>你可以导出包含图片的备份，或分享搭配图片。请妥善保管所选位置中的文件，并确认接收方。若选择第三方存储或分享服务，相应服务也会处理你交给它的内容。</li>
+<li><strong>附近传输与局域网同步。</strong>确认配对后，数据在你选定的设备间加密传输，不经过开发者服务器。开启局域网自动同步后，已连接的可信设备可以接收后续更改。</li>
+<li><strong>iCloud 同步。</strong>使用 iOS 17 或更高版本的 Pro 用户可选择启用。启用后，App 通过 Apple 的 CloudKit 服务把数据和图片保存在你自己 iCloud 账户的私有数据库中，供你的设备同步。为防止不同账户的数据混合，App 会在本机保存用于核对 iCloud 账户的标识。</li>
+</ul>
+<p>你可以在“我的”中的“数据同步”关闭自动同步。停止同步不会自动删除已传送的副本。设备的系统备份由你在系统设置中另行管理。</p>
+</section>
+
+<section class="card">
+<h2>4. 天气与购买服务</h2>
+<p>App Store 版在 iOS 16 或更高版本上使用 Apple WeatherKit。查找城市或查询天气时，Apple 的地理编码和天气服务会处理你输入的地点或相应坐标，用来返回地名和天气预报。App 在设备上缓存天气结果。位置信息不用于广告或跟踪。个人自签版本使用和风天气及其代理服务查询天气。</p>
+<p>购买和恢复 Pro 由 Apple 的 App Store 处理。App 通过 StoreKit 验证购买状态来解锁功能，开发者不会取得你的支付卡信息。有关 Apple 服务的数据处理，请参阅 <a href="https://www.apple.com/legal/privacy/szh/">Apple 隐私政策</a>。</p>
+</section>
+
+<section class="card">
+<h2>5. 分类锁</h2>
+<p>你可以用密码保护衣物类别或场景分类。密码的加盐哈希值优先保存在本机钥匙串中。钥匙串不可用时，App 会使用沙盒中的受保护文件。分类锁密码不会上传给开发者。</p>
+<p>尚未解锁的受保护内容默认不显示，也不会随默认备份导出。需要导出或传输受保护内容时，请先完成验证。请牢记密码，开发者无法替你找回。</p>
+</section>
+
+<section class="card">
+<h2>6. 保存和删除</h2>
+<p>本机衣橱内容会保留到你删除为止。4.0 中删除的衣物和搭配可在本机“最近删除”中恢复或永久删除。“最近删除”不参与应用内的衣橱备份或同步。选择“我的”中的“清除全部数据”会清空本机衣橱和最近删除。</p>
+<p>如需清除所有副本，请先在相关设备上关闭同步，分别处理各设备中的数据和已导出的文件。清除本机衣橱或删除 App 不会自动清除 iCloud 中的所有副本。你可以在系统的 iCloud 储存空间设置中管理或删除本 App 的云端数据，详见 <a href="https://support.apple.com/zh-cn/guide/icloud/mm62d92d6b3e/icloud">Apple 的第三方 App 数据管理说明</a>。</p>
+</section>
+
+<section class="card">
+<h2>7. 儿童、政策变更与联系</h2>
+<p>本 App 不专门面向儿童收集个人信息。如数据处理方式发生变化，我们会更新本页并注明生效日期。</p>
+<p>如果你对本政策有疑问，或需要协助查看、导出或删除数据，请联系 <a href="mailto:ushio0314@163.com">ushio0314@163.com</a>。我们会使用你的邮箱和你主动提供的信息答复请求。请勿发送密码或私人照片。</p>
+</section>
 <nav><a href="index.html">返回首页</a><a href="support.html">支持</a></nav>
-<footer>最后更新 2026-11-10</footer>
+<footer>最后更新 2026-12-28</footer>
 </main></body></html>
